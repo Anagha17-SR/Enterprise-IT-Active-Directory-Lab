@@ -197,3 +197,31 @@ It provided hands-on experience with common responsibilities associated with IT 
 ## Disclaimer
 
 This project was completed in a personal virtual lab for educational and professional development purposes. All employee accounts and organizational data are simulated.
+
+
+
+## Screenshot Gallery and Technical Evidence
+
+This gallery contains 28 selected screenshots demonstrating practical infrastructure configuration, security administration and IT Help Desk troubleshooting.
+
+### Active Directory Infrastructure
+
+![Active Directory Infrastructure](screenshots/03-organizational-units-and-groups.png)
+
+### Account Lockout and Recovery
+
+![Account Lockout and Recovery](screenshots/24-account-lockout-and-recovery.png)
+
+### Employee Offboarding
+
+![Employee Offboarding](screenshots/25-employee-offboarding.png)
+
+### Department Access Management
+
+![Finance Access Granted](screenshots/27-finance-access-granted.png)
+
+![HR Access Revoked](screenshots/28-hr-access-revoked.png)
+
+### Complete Technical Evidence
+
+[View All 28 Lab Screenshots and Technical Explanations](screenshots/README.md)
